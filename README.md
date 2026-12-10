@@ -1,5 +1,10 @@
 # FORM-21096: Infinite-Dimensional Henstock Path-Space Cardinality & Banach Structure
 
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-Init%20only-brightgreen)](#verification)
+[![unsolved-science PR #4854](https://img.shields.io/badge/unsolved--science-PR%20%234854-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4854)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Resolution of the cardinality, Hamel-dimension, and Banach-cardinal questions posed in:
 
 > R. Gaitán and M. G. Morales, *"The Feynman integral path a Henstock integral: a survey and open problems"*, arXiv:2002.12691 (2020), Section 6.2.
