@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-21096: Infinite-Dimensional Henstock Path-Space Cardinality & Banach Structure"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/henstock-path-space-cardinality-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"

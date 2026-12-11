@@ -1,0 +1,23 @@
+{
+  "title": "FORM-21096: Infinite-Dimensional Henstock Path-Space Cardinality & Banach Structure",
+  "description": "Standalone pure Lean 4 (v4.36.0) resolution of Section 6.2 of Gaitan & Morales (arXiv:2002.12691): exact cardinalities Card(H')=2^c and Card(H)=2^(2^c) and Kruse Banach-cardinal identities for Henstock path-space integrals (FORM-21096)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2002.12691",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
